@@ -1,0 +1,1059 @@
+{
+    "experiment_id": "a737b8e398a045659b62b10d3827fd61",
+    "started_at": "2026-12-08T03:24:25.626081+00:00",
+    "completed_at": "2026-12-08T03:25:58.664395+00:00",
+    "warmup_runs": 2,
+    "iterations": 10,
+    "environment": {
+        "quantumshield_version": "0.1.0",
+        "python_version": "3.12.10",
+        "implementation": "cpython",
+        "operating_system": "Windows",
+        "operating_system_release": "10",
+        "machine_architecture": "AMD64",
+        "processor": "Intel64 Family 6 Model 122 Stepping 8, GenuineIntel",
+        "cpu_count": 2,
+        "liboqs_version": "0.16.0"
+    },
+    "samples": [
+        {
+            "operation": "keygen",
+            "algorithm": "ML-KEM-768",
+            "duration_ns": 446600,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "ML-KEM-768",
+            "duration_ns": 404400,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "ML-KEM-768",
+            "duration_ns": 429400,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "ML-KEM-768",
+            "duration_ns": 416700,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "ML-KEM-768",
+            "duration_ns": 422000,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "ML-KEM-768",
+            "duration_ns": 417100,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "ML-KEM-768",
+            "duration_ns": 403100,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "ML-KEM-768",
+            "duration_ns": 420900,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "ML-KEM-768",
+            "duration_ns": 406800,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "ML-KEM-768",
+            "duration_ns": 407700,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "encapsulation",
+            "algorithm": "ML-KEM-768",
+            "duration_ns": 416700,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "encapsulation",
+            "algorithm": "ML-KEM-768",
+            "duration_ns": 431200,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "encapsulation",
+            "algorithm": "ML-KEM-768",
+            "duration_ns": 408600,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "encapsulation",
+            "algorithm": "ML-KEM-768",
+            "duration_ns": 416400,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "encapsulation",
+            "algorithm": "ML-KEM-768",
+            "duration_ns": 420300,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "encapsulation",
+            "algorithm": "ML-KEM-768",
+            "duration_ns": 569500,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "encapsulation",
+            "algorithm": "ML-KEM-768",
+            "duration_ns": 551300,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "encapsulation",
+            "algorithm": "ML-KEM-768",
+            "duration_ns": 498800,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "encapsulation",
+            "algorithm": "ML-KEM-768",
+            "duration_ns": 429700,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "encapsulation",
+            "algorithm": "ML-KEM-768",
+            "duration_ns": 428500,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "decapsulation",
+            "algorithm": "ML-KEM-768",
+            "duration_ns": 108100,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "decapsulation",
+            "algorithm": "ML-KEM-768",
+            "duration_ns": 110000,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "decapsulation",
+            "algorithm": "ML-KEM-768",
+            "duration_ns": 108600,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "decapsulation",
+            "algorithm": "ML-KEM-768",
+            "duration_ns": 107600,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "decapsulation",
+            "algorithm": "ML-KEM-768",
+            "duration_ns": 107500,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "decapsulation",
+            "algorithm": "ML-KEM-768",
+            "duration_ns": 107200,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "decapsulation",
+            "algorithm": "ML-KEM-768",
+            "duration_ns": 108100,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "decapsulation",
+            "algorithm": "ML-KEM-768",
+            "duration_ns": 107400,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "decapsulation",
+            "algorithm": "ML-KEM-768",
+            "duration_ns": 108100,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "decapsulation",
+            "algorithm": "ML-KEM-768",
+            "duration_ns": 107200,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "ML-DSA-65",
+            "duration_ns": 590100,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "ML-DSA-65",
+            "duration_ns": 594700,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "ML-DSA-65",
+            "duration_ns": 579000,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "ML-DSA-65",
+            "duration_ns": 583100,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "ML-DSA-65",
+            "duration_ns": 605700,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "ML-DSA-65",
+            "duration_ns": 585500,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "ML-DSA-65",
+            "duration_ns": 596100,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "ML-DSA-65",
+            "duration_ns": 655100,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "ML-DSA-65",
+            "duration_ns": 586900,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "ML-DSA-65",
+            "duration_ns": 592100,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "sign",
+            "algorithm": "ML-DSA-65",
+            "duration_ns": 1156700,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "sign",
+            "algorithm": "ML-DSA-65",
+            "duration_ns": 1454800,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "sign",
+            "algorithm": "ML-DSA-65",
+            "duration_ns": 1816800,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "sign",
+            "algorithm": "ML-DSA-65",
+            "duration_ns": 743700,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "sign",
+            "algorithm": "ML-DSA-65",
+            "duration_ns": 993700,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "sign",
+            "algorithm": "ML-DSA-65",
+            "duration_ns": 893100,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "sign",
+            "algorithm": "ML-DSA-65",
+            "duration_ns": 2485200,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "sign",
+            "algorithm": "ML-DSA-65",
+            "duration_ns": 880500,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "sign",
+            "algorithm": "ML-DSA-65",
+            "duration_ns": 751300,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "sign",
+            "algorithm": "ML-DSA-65",
+            "duration_ns": 851800,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "verify",
+            "algorithm": "ML-DSA-65",
+            "duration_ns": 265600,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "verify",
+            "algorithm": "ML-DSA-65",
+            "duration_ns": 267000,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "verify",
+            "algorithm": "ML-DSA-65",
+            "duration_ns": 266300,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "verify",
+            "algorithm": "ML-DSA-65",
+            "duration_ns": 265400,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "verify",
+            "algorithm": "ML-DSA-65",
+            "duration_ns": 265000,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "verify",
+            "algorithm": "ML-DSA-65",
+            "duration_ns": 264600,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "verify",
+            "algorithm": "ML-DSA-65",
+            "duration_ns": 304200,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "verify",
+            "algorithm": "ML-DSA-65",
+            "duration_ns": 265400,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "verify",
+            "algorithm": "ML-DSA-65",
+            "duration_ns": 265500,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "verify",
+            "algorithm": "ML-DSA-65",
+            "duration_ns": 266100,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "duration_ns": 148308000,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "duration_ns": 146205000,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "duration_ns": 144711800,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "duration_ns": 148481200,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "duration_ns": 147180300,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "duration_ns": 146786100,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "duration_ns": 148586500,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "duration_ns": 143749600,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "duration_ns": 145184000,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "duration_ns": 145069400,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "sign",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "duration_ns": 1111332700,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "sign",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "duration_ns": 1113283200,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "sign",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "duration_ns": 1111119500,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "sign",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "duration_ns": 1100689600,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "sign",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "duration_ns": 1109612800,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "sign",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "duration_ns": 1102770000,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "sign",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "duration_ns": 1101086400,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "sign",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "duration_ns": 1117681900,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "sign",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "duration_ns": 1112801900,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "sign",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "duration_ns": 1112481100,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "verify",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "duration_ns": 1086600,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "verify",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "duration_ns": 1087200,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "verify",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "duration_ns": 1086700,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "verify",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "duration_ns": 1086800,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "verify",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "duration_ns": 1125300,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "verify",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "duration_ns": 1087100,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "verify",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "duration_ns": 1086500,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "verify",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "duration_ns": 1129900,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "verify",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "duration_ns": 1087400,
+            "cpu_duration_ns": null
+        },
+        {
+            "operation": "verify",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "duration_ns": 1086600,
+            "cpu_duration_ns": null
+        }
+    ],
+    "statistics": {
+        "ML-KEM-768:keygen": {
+            "sample_count": 10,
+            "minimum_ns": 403100,
+            "maximum_ns": 446600,
+            "mean_ns": 417470.0,
+            "median_ns": 416900.0,
+            "p95_ns": 438860.0,
+            "p99_ns": 445052.0,
+            "cpu_minimum_ns": null,
+            "cpu_maximum_ns": null,
+            "cpu_mean_ns": null,
+            "cpu_median_ns": null,
+            "cpu_p95_ns": null,
+            "cpu_p99_ns": null
+        },
+        "ML-KEM-768:encapsulation": {
+            "sample_count": 10,
+            "minimum_ns": 408600,
+            "maximum_ns": 569500,
+            "mean_ns": 457100.0,
+            "median_ns": 429100.0,
+            "p95_ns": 561310.0,
+            "p99_ns": 567862.0,
+            "cpu_minimum_ns": null,
+            "cpu_maximum_ns": null,
+            "cpu_mean_ns": null,
+            "cpu_median_ns": null,
+            "cpu_p95_ns": null,
+            "cpu_p99_ns": null
+        },
+        "ML-KEM-768:decapsulation": {
+            "sample_count": 10,
+            "minimum_ns": 107200,
+            "maximum_ns": 110000,
+            "mean_ns": 107980.0,
+            "median_ns": 107850.0,
+            "p95_ns": 109370.0,
+            "p99_ns": 109874.0,
+            "cpu_minimum_ns": null,
+            "cpu_maximum_ns": null,
+            "cpu_mean_ns": null,
+            "cpu_median_ns": null,
+            "cpu_p95_ns": null,
+            "cpu_p99_ns": null
+        },
+        "ML-DSA-65:keygen": {
+            "sample_count": 10,
+            "minimum_ns": 579000,
+            "maximum_ns": 655100,
+            "mean_ns": 596830.0,
+            "median_ns": 591100.0,
+            "p95_ns": 632870.0,
+            "p99_ns": 650654.0,
+            "cpu_minimum_ns": null,
+            "cpu_maximum_ns": null,
+            "cpu_mean_ns": null,
+            "cpu_median_ns": null,
+            "cpu_p95_ns": null,
+            "cpu_p99_ns": null
+        },
+        "ML-DSA-65:sign": {
+            "sample_count": 10,
+            "minimum_ns": 743700,
+            "maximum_ns": 2485200,
+            "mean_ns": 1202760.0,
+            "median_ns": 943400.0,
+            "p95_ns": 2184420.0000000005,
+            "p99_ns": 2425044.0,
+            "cpu_minimum_ns": null,
+            "cpu_maximum_ns": null,
+            "cpu_mean_ns": null,
+            "cpu_median_ns": null,
+            "cpu_p95_ns": null,
+            "cpu_p99_ns": null
+        },
+        "ML-DSA-65:verify": {
+            "sample_count": 10,
+            "minimum_ns": 264600,
+            "maximum_ns": 304200,
+            "mean_ns": 269510.0,
+            "median_ns": 265550.0,
+            "p95_ns": 287460.0,
+            "p99_ns": 300852.0,
+            "cpu_minimum_ns": null,
+            "cpu_maximum_ns": null,
+            "cpu_mean_ns": null,
+            "cpu_median_ns": null,
+            "cpu_p95_ns": null,
+            "cpu_p99_ns": null
+        },
+        "SLH_DSA_PURE_SHA2_128S:keygen": {
+            "sample_count": 10,
+            "minimum_ns": 143749600,
+            "maximum_ns": 148586500,
+            "mean_ns": 146426190.0,
+            "median_ns": 146495550.0,
+            "p95_ns": 148539115.0,
+            "p99_ns": 148577023.0,
+            "cpu_minimum_ns": null,
+            "cpu_maximum_ns": null,
+            "cpu_mean_ns": null,
+            "cpu_median_ns": null,
+            "cpu_p95_ns": null,
+            "cpu_p99_ns": null
+        },
+        "SLH_DSA_PURE_SHA2_128S:sign": {
+            "sample_count": 10,
+            "minimum_ns": 1100689600,
+            "maximum_ns": 1117681900,
+            "mean_ns": 1109285910.0,
+            "median_ns": 1111226100.0,
+            "p95_ns": 1115702485.0,
+            "p99_ns": 1117286017.0,
+            "cpu_minimum_ns": null,
+            "cpu_maximum_ns": null,
+            "cpu_mean_ns": null,
+            "cpu_median_ns": null,
+            "cpu_p95_ns": null,
+            "cpu_p99_ns": null
+        },
+        "SLH_DSA_PURE_SHA2_128S:verify": {
+            "sample_count": 10,
+            "minimum_ns": 1086500,
+            "maximum_ns": 1129900,
+            "mean_ns": 1095010.0,
+            "median_ns": 1086950.0,
+            "p95_ns": 1127830.0,
+            "p99_ns": 1129486.0,
+            "cpu_minimum_ns": null,
+            "cpu_maximum_ns": null,
+            "cpu_mean_ns": null,
+            "cpu_median_ns": null,
+            "cpu_p95_ns": null,
+            "cpu_p99_ns": null
+        }
+    },
+    "batch_cpu_samples": [
+        {
+            "operation": "keygen",
+            "algorithm": "ML-KEM-768",
+            "batch_size": 10,
+            "repetition": 1,
+            "cpu_duration_ns": 0,
+            "wall_duration_ns": 3993800
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "ML-KEM-768",
+            "batch_size": 10,
+            "repetition": 2,
+            "cpu_duration_ns": 0,
+            "wall_duration_ns": 4021900
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "ML-KEM-768",
+            "batch_size": 10,
+            "repetition": 3,
+            "cpu_duration_ns": 0,
+            "wall_duration_ns": 4069200
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "ML-KEM-768",
+            "batch_size": 10,
+            "repetition": 4,
+            "cpu_duration_ns": 15625000,
+            "wall_duration_ns": 4049000
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "ML-KEM-768",
+            "batch_size": 10,
+            "repetition": 5,
+            "cpu_duration_ns": 0,
+            "wall_duration_ns": 3970800
+        },
+        {
+            "operation": "encapsulation",
+            "algorithm": "ML-KEM-768",
+            "batch_size": 10,
+            "repetition": 1,
+            "cpu_duration_ns": 0,
+            "wall_duration_ns": 4202700
+        },
+        {
+            "operation": "encapsulation",
+            "algorithm": "ML-KEM-768",
+            "batch_size": 10,
+            "repetition": 2,
+            "cpu_duration_ns": 15625000,
+            "wall_duration_ns": 4242600
+        },
+        {
+            "operation": "encapsulation",
+            "algorithm": "ML-KEM-768",
+            "batch_size": 10,
+            "repetition": 3,
+            "cpu_duration_ns": 0,
+            "wall_duration_ns": 4102700
+        },
+        {
+            "operation": "encapsulation",
+            "algorithm": "ML-KEM-768",
+            "batch_size": 10,
+            "repetition": 4,
+            "cpu_duration_ns": 0,
+            "wall_duration_ns": 4136300
+        },
+        {
+            "operation": "encapsulation",
+            "algorithm": "ML-KEM-768",
+            "batch_size": 10,
+            "repetition": 5,
+            "cpu_duration_ns": 15625000,
+            "wall_duration_ns": 4456000
+        },
+        {
+            "operation": "decapsulation",
+            "algorithm": "ML-KEM-768",
+            "batch_size": 10,
+            "repetition": 1,
+            "cpu_duration_ns": 0,
+            "wall_duration_ns": 1065400
+        },
+        {
+            "operation": "decapsulation",
+            "algorithm": "ML-KEM-768",
+            "batch_size": 10,
+            "repetition": 2,
+            "cpu_duration_ns": 0,
+            "wall_duration_ns": 1059300
+        },
+        {
+            "operation": "decapsulation",
+            "algorithm": "ML-KEM-768",
+            "batch_size": 10,
+            "repetition": 3,
+            "cpu_duration_ns": 0,
+            "wall_duration_ns": 1062100
+        },
+        {
+            "operation": "decapsulation",
+            "algorithm": "ML-KEM-768",
+            "batch_size": 10,
+            "repetition": 4,
+            "cpu_duration_ns": 0,
+            "wall_duration_ns": 1058700
+        },
+        {
+            "operation": "decapsulation",
+            "algorithm": "ML-KEM-768",
+            "batch_size": 10,
+            "repetition": 5,
+            "cpu_duration_ns": 0,
+            "wall_duration_ns": 1053300
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "ML-DSA-65",
+            "batch_size": 10,
+            "repetition": 1,
+            "cpu_duration_ns": 15625000,
+            "wall_duration_ns": 5875600
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "ML-DSA-65",
+            "batch_size": 10,
+            "repetition": 2,
+            "cpu_duration_ns": 0,
+            "wall_duration_ns": 5810000
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "ML-DSA-65",
+            "batch_size": 10,
+            "repetition": 3,
+            "cpu_duration_ns": 0,
+            "wall_duration_ns": 5815100
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "ML-DSA-65",
+            "batch_size": 10,
+            "repetition": 4,
+            "cpu_duration_ns": 15625000,
+            "wall_duration_ns": 5885500
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "ML-DSA-65",
+            "batch_size": 10,
+            "repetition": 5,
+            "cpu_duration_ns": 0,
+            "wall_duration_ns": 5822000
+        },
+        {
+            "operation": "sign",
+            "algorithm": "ML-DSA-65",
+            "batch_size": 10,
+            "repetition": 1,
+            "cpu_duration_ns": 15625000,
+            "wall_duration_ns": 16408400
+        },
+        {
+            "operation": "sign",
+            "algorithm": "ML-DSA-65",
+            "batch_size": 10,
+            "repetition": 2,
+            "cpu_duration_ns": 15625000,
+            "wall_duration_ns": 13142800
+        },
+        {
+            "operation": "sign",
+            "algorithm": "ML-DSA-65",
+            "batch_size": 10,
+            "repetition": 3,
+            "cpu_duration_ns": 15625000,
+            "wall_duration_ns": 14675400
+        },
+        {
+            "operation": "sign",
+            "algorithm": "ML-DSA-65",
+            "batch_size": 10,
+            "repetition": 4,
+            "cpu_duration_ns": 15625000,
+            "wall_duration_ns": 17954200
+        },
+        {
+            "operation": "sign",
+            "algorithm": "ML-DSA-65",
+            "batch_size": 10,
+            "repetition": 5,
+            "cpu_duration_ns": 15625000,
+            "wall_duration_ns": 14536600
+        },
+        {
+            "operation": "verify",
+            "algorithm": "ML-DSA-65",
+            "batch_size": 10,
+            "repetition": 1,
+            "cpu_duration_ns": 0,
+            "wall_duration_ns": 2920700
+        },
+        {
+            "operation": "verify",
+            "algorithm": "ML-DSA-65",
+            "batch_size": 10,
+            "repetition": 2,
+            "cpu_duration_ns": 15625000,
+            "wall_duration_ns": 3092900
+        },
+        {
+            "operation": "verify",
+            "algorithm": "ML-DSA-65",
+            "batch_size": 10,
+            "repetition": 3,
+            "cpu_duration_ns": 0,
+            "wall_duration_ns": 2757800
+        },
+        {
+            "operation": "verify",
+            "algorithm": "ML-DSA-65",
+            "batch_size": 10,
+            "repetition": 4,
+            "cpu_duration_ns": 0,
+            "wall_duration_ns": 2757300
+        },
+        {
+            "operation": "verify",
+            "algorithm": "ML-DSA-65",
+            "batch_size": 10,
+            "repetition": 5,
+            "cpu_duration_ns": 0,
+            "wall_duration_ns": 2834100
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "batch_size": 10,
+            "repetition": 1,
+            "cpu_duration_ns": 1453125000,
+            "wall_duration_ns": 1453901500
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "batch_size": 10,
+            "repetition": 2,
+            "cpu_duration_ns": 1453125000,
+            "wall_duration_ns": 1453089000
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "batch_size": 10,
+            "repetition": 3,
+            "cpu_duration_ns": 1468750000,
+            "wall_duration_ns": 1471267000
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "batch_size": 10,
+            "repetition": 4,
+            "cpu_duration_ns": 1437500000,
+            "wall_duration_ns": 1448689100
+        },
+        {
+            "operation": "keygen",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "batch_size": 10,
+            "repetition": 5,
+            "cpu_duration_ns": 1453125000,
+            "wall_duration_ns": 1449413800
+        },
+        {
+            "operation": "sign",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "batch_size": 10,
+            "repetition": 1,
+            "cpu_duration_ns": 11015625000,
+            "wall_duration_ns": 11038697800
+        },
+        {
+            "operation": "sign",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "batch_size": 10,
+            "repetition": 2,
+            "cpu_duration_ns": 11000000000,
+            "wall_duration_ns": 11084020400
+        },
+        {
+            "operation": "sign",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "batch_size": 10,
+            "repetition": 3,
+            "cpu_duration_ns": 11031250000,
+            "wall_duration_ns": 11076158100
+        },
+        {
+            "operation": "sign",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "batch_size": 10,
+            "repetition": 4,
+            "cpu_duration_ns": 11031250000,
+            "wall_duration_ns": 11066435500
+        },
+        {
+            "operation": "sign",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "batch_size": 10,
+            "repetition": 5,
+            "cpu_duration_ns": 10984375000,
+            "wall_duration_ns": 11050059900
+        },
+        {
+            "operation": "verify",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "batch_size": 10,
+            "repetition": 1,
+            "cpu_duration_ns": 15625000,
+            "wall_duration_ns": 11079300
+        },
+        {
+            "operation": "verify",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "batch_size": 10,
+            "repetition": 2,
+            "cpu_duration_ns": 0,
+            "wall_duration_ns": 11039500
+        },
+        {
+            "operation": "verify",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "batch_size": 10,
+            "repetition": 3,
+            "cpu_duration_ns": 15625000,
+            "wall_duration_ns": 10859600
+        },
+        {
+            "operation": "verify",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "batch_size": 10,
+            "repetition": 4,
+            "cpu_duration_ns": 15625000,
+            "wall_duration_ns": 10799400
+        },
+        {
+            "operation": "verify",
+            "algorithm": "SLH_DSA_PURE_SHA2_128S",
+            "batch_size": 10,
+            "repetition": 5,
+            "cpu_duration_ns": 0,
+            "wall_duration_ns": 10648500
+        }
+    ]
+}
