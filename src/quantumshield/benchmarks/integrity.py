@@ -1,4 +1,3 @@
-
 import math
 import re
 from dataclasses import asdict, dataclass
@@ -9,6 +8,9 @@ from quantumshield.benchmarks.models import (
     BatchCpuSample,
     BenchmarkSample,
     ExperimentConfiguration,
+)
+from quantumshield.metrics.confidence_intervals import (
+    calculate_median_confidence_interval,
 )
 from quantumshield.metrics.cpu_statistics import (
     calculate_cpu_batch_statistics,
@@ -127,9 +129,7 @@ def _validate_configuration(
 
     for field_name in required_fields:
         if field_name not in configuration_data:
-            errors.append(
-                f"Configuration is missing field: {field_name}"
-            )
+            errors.append(f"Configuration is missing field: {field_name}")
 
     integer_fields = (
         "warmup_runs",
@@ -180,9 +180,7 @@ def _validate_configuration(
         top_level_value = report.get(field_name)
 
         if not _is_integer(top_level_value):
-            errors.append(
-                f"Top-level {field_name} must be an integer"
-            )
+            errors.append(f"Top-level {field_name} must be an integer")
         elif top_level_value != getattr(configuration, field_name):
             errors.append(
                 f"Top-level {field_name} does not match configuration"
@@ -350,19 +348,13 @@ def _validate_batch_cpu_samples(
             )
             continue
 
-        if (
-            not _is_integer(cpu_duration_ns)
-            or cpu_duration_ns < 0
-        ):
+        if not _is_integer(cpu_duration_ns) or cpu_duration_ns < 0:
             errors.append(
                 f"CPU batch sample {index} has an invalid CPU duration"
             )
             continue
 
-        if (
-            not _is_integer(wall_duration_ns)
-            or wall_duration_ns < 0
-        ):
+        if not _is_integer(wall_duration_ns) or wall_duration_ns < 0:
             errors.append(
                 f"CPU batch sample {index} has an invalid wall duration"
             )
@@ -551,6 +543,177 @@ def _validate_stability_statistics(
         )
 
 
+def _compare_confidence_interval(
+    actual: Any,
+    expected: dict[str, Any],
+    interval_key: str,
+    errors: list[str],
+) -> None:
+    """Compare a serialized confidence interval with its recalculated value."""
+
+    if not isinstance(actual, dict):
+        errors.append(
+            f"Confidence interval for {interval_key} must be an object"
+        )
+        return
+
+    expected_fields = set(expected)
+    actual_fields = set(actual)
+
+    if actual_fields != expected_fields:
+        missing_fields = expected_fields - actual_fields
+        extra_fields = actual_fields - expected_fields
+
+        if missing_fields:
+            errors.append(
+                f"Confidence interval for {interval_key} is missing fields: "
+                f"{', '.join(sorted(missing_fields))}"
+            )
+
+        if extra_fields:
+            errors.append(
+                f"Confidence interval for {interval_key} has unexpected fields: "
+                f"{', '.join(sorted(extra_fields))}"
+            )
+
+    for field_name, expected_value in expected.items():
+        if field_name not in actual:
+            continue
+
+        actual_value = actual[field_name]
+
+        if expected_value is None:
+            if actual_value is not None:
+                errors.append(
+                    f"Confidence interval for {interval_key} has an invalid "
+                    f"{field_name}"
+                )
+            continue
+
+        if isinstance(expected_value, bool):
+            if not isinstance(actual_value, bool) or actual_value != expected_value:
+                errors.append(
+                    f"Confidence interval for {interval_key} does not match "
+                    f"{field_name}"
+                )
+            continue
+
+        if isinstance(expected_value, str):
+            if not isinstance(actual_value, str) or actual_value != expected_value:
+                errors.append(
+                    f"Confidence interval for {interval_key} does not match "
+                    f"{field_name}"
+                )
+            continue
+
+        if isinstance(expected_value, int):
+            if not _is_integer(actual_value) or actual_value != expected_value:
+                errors.append(
+                    f"Confidence interval for {interval_key} does not match "
+                    f"{field_name}"
+                )
+            continue
+
+        if isinstance(expected_value, float):
+            if not _is_finite_number(actual_value):
+                errors.append(
+                    f"Confidence interval for {interval_key} has an invalid "
+                    f"{field_name}"
+                )
+                continue
+
+            if not math.isclose(
+                actual_value,
+                expected_value,
+                rel_tol=1e-12,
+                abs_tol=1e-15,
+            ):
+                errors.append(
+                    f"Confidence interval for {interval_key} does not match "
+                    f"{field_name}"
+                )
+
+
+def _validate_confidence_intervals(
+    report: dict[str, Any],
+    sample_groups: dict[str, list[BenchmarkSample]],
+    errors: list[str],
+) -> None:
+    """Recalculate and validate median confidence intervals when present."""
+
+    if "confidence_intervals" not in report:
+        return
+
+    raw_intervals = report["confidence_intervals"]
+
+    if not isinstance(raw_intervals, dict):
+        errors.append("Confidence intervals must be an object")
+        return
+
+    expected_intervals: dict[str, dict[str, Any]] = {}
+
+    for group_key, samples in sample_groups.items():
+        algorithm = samples[0].algorithm
+        operation = samples[0].operation
+
+        wall_key = f"{group_key}:wall_time_ns"
+
+        try:
+            wall_interval = calculate_median_confidence_interval(
+                [sample.duration_ns for sample in samples],
+                algorithm=algorithm,
+                operation=operation,
+                metric="wall_time_ns",
+            )
+            expected_intervals[wall_key] = asdict(wall_interval)
+        except (TypeError, ValueError):
+            errors.append(
+                f"Cannot calculate wall-clock confidence interval for {group_key}"
+            )
+
+        cpu_durations = [
+            sample.cpu_duration_ns
+            for sample in samples
+            if sample.cpu_duration_ns is not None
+        ]
+
+        if cpu_durations and len(cpu_durations) != len(samples):
+            errors.append(
+                f"Cannot validate CPU confidence interval for {group_key}: "
+                "partially measured samples"
+            )
+            continue
+
+        if len(cpu_durations) == len(samples):
+            cpu_key = f"{group_key}:cpu_time_ns"
+
+            try:
+                cpu_interval = calculate_median_confidence_interval(
+                    cpu_durations,
+                    algorithm=algorithm,
+                    operation=operation,
+                    metric="cpu_time_ns",
+                )
+                expected_intervals[cpu_key] = asdict(cpu_interval)
+            except (TypeError, ValueError):
+                errors.append(
+                    f"Cannot calculate CPU confidence interval for {group_key}"
+                )
+
+    if set(raw_intervals) != set(expected_intervals):
+        errors.append(
+            "Confidence interval groups do not match expected sample metrics"
+        )
+
+    for key, expected in expected_intervals.items():
+        _compare_confidence_interval(
+            raw_intervals.get(key),
+            expected,
+            key,
+            errors,
+        )
+
+
 def validate_experiment_report(
     report: dict[str, Any],
 ) -> ExperimentIntegrityReport:
@@ -608,6 +771,12 @@ def validate_experiment_report(
     )
 
     _validate_stability_statistics(
+        report,
+        sample_groups,
+        errors,
+    )
+
+    _validate_confidence_intervals(
         report,
         sample_groups,
         errors,

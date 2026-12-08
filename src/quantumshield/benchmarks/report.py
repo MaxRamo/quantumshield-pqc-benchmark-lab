@@ -7,6 +7,7 @@ from quantumshield.benchmarks.models import (
     BenchmarkSample,
     ExperimentConfiguration,
 )
+from quantumshield.metrics.confidence_intervals import MedianConfidenceInterval
 from quantumshield.metrics.cpu_statistics import CpuBatchStatistics
 from quantumshield.metrics.stability import StabilityStatistics
 from quantumshield.metrics.statistics import BenchmarkStatistics
@@ -30,6 +31,9 @@ class ExperimentReport:
         default_factory=dict
     )
     stability_statistics: dict[str, StabilityStatistics] = field(
+        default_factory=dict
+    )
+    confidence_intervals: dict[str, MedianConfidenceInterval] = field(
         default_factory=dict
     )
 

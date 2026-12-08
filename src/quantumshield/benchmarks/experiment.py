@@ -14,6 +14,9 @@ from quantumshield.benchmarks.models import (
 from quantumshield.benchmarks.report import ExperimentReport
 from quantumshield.benchmarks.storage import save_report
 from quantumshield.benchmarks.suite import BenchmarkSuite
+from quantumshield.metrics.confidence_intervals import (
+    calculate_median_confidence_interval,
+)
 from quantumshield.metrics.cpu_statistics import (
     calculate_cpu_batch_statistics,
 )
@@ -32,6 +35,54 @@ CPU_WARMUP_BATCHES = 1
 
 WALL_CLOCK = "time.perf_counter_ns"
 CPU_CLOCK = "time.thread_time_ns"
+
+
+def _calculate_confidence_intervals(
+    grouped_samples: dict[str, list[BenchmarkSample]],
+) -> dict:
+    """Calculate median confidence intervals for individual measurements."""
+
+    confidence_intervals = {}
+
+    for key, group in grouped_samples.items():
+        algorithm = group[0].algorithm
+        operation = group[0].operation
+
+        wall_key = f"{key}:wall_time_ns"
+
+        confidence_intervals[wall_key] = (
+            calculate_median_confidence_interval(
+                [sample.duration_ns for sample in group],
+                algorithm=algorithm,
+                operation=operation,
+                metric="wall_time_ns",
+            )
+        )
+
+        cpu_durations = [
+            sample.cpu_duration_ns
+            for sample in group
+            if sample.cpu_duration_ns is not None
+        ]
+
+        if cpu_durations and len(cpu_durations) != len(group):
+            raise ValueError(
+                "Cannot calculate CPU statistics from partially measured samples"
+            )
+
+        if len(cpu_durations) == len(group):
+            cpu_key = f"{key}:cpu_time_ns"
+
+            confidence_intervals[cpu_key] = (
+                calculate_median_confidence_interval(
+                    cpu_durations,
+                    algorithm=algorithm,
+                    operation=operation,
+                    metric="cpu_time_ns",
+                )
+            )
+
+    return confidence_intervals
 
 
 def run_experiment(
@@ -143,6 +194,10 @@ def run_experiment(
         for key, group in grouped_samples.items()
     }
 
+    confidence_intervals = _calculate_confidence_intervals(
+        grouped_samples
+    )
+
     grouped_cpu_samples: dict[str, list[BatchCpuSample]] = {}
 
     for sample in batch_cpu_samples:
@@ -169,6 +224,7 @@ def run_experiment(
         batch_cpu_samples=batch_cpu_samples,
         cpu_statistics=cpu_statistics,
         stability_statistics=stability_statistics,
+        confidence_intervals=confidence_intervals,
     )
 
 
